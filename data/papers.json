@@ -1,0 +1,212 @@
+[
+  {
+    "id": "2409.07429",
+    "name": "Agent Workflow Memory",
+    "title": "Agent Workflow Memory",
+    "year": 2024,
+    "category": "memory",
+    "summary": "The agent turns web navigation histories into reusable workflows, either from offline examples or from tasks it encounters online. On Mind2Web’s cross-domain split, the online version completed 35.5% of individual steps correctly but only 1.7% of entire tasks, a gap worth tracking in long workflows.",
+    "url": "https://arxiv.org/abs/2409.07429",
+    "code": "https://github.com/zorazrw/agent-workflow-memory"
+  },
+  {
+    "id": "2308.10144",
+    "name": "ExpeL",
+    "title": "ExpeL: LLM Agents Are Experiential Learners",
+    "year": 2023,
+    "category": "memory",
+    "summary": "ExpeL compares successful and failed attempts to extract advice for future tasks. When adapting lessons from HotpotQA to FEVER, using target examples to revise the advice raised success from 65% to 70%, with both agents seeing the same examples at inference.",
+    "url": "https://arxiv.org/abs/2308.10144",
+    "code": "https://github.com/LeapLabTHU/ExpeL"
+  },
+  {
+    "id": "2305.16291",
+    "name": "Voyager",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "year": 2023,
+    "category": "memory",
+    "summary": "Voyager saves successful Minecraft programs as skills and retrieves them to build more complex behaviors. The authors emptied its inventory and moved it to a fresh world, where it reused the library to solve unseen tasks that the baselines failed within 50 prompting iterations.",
+    "url": "https://arxiv.org/abs/2305.16291",
+    "code": "https://github.com/MineDojo/Voyager"
+  },
+  {
+    "id": "2303.11366",
+    "name": "Reflexion",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "year": 2023,
+    "category": "memory",
+    "summary": "After a failed attempt, the agent writes a short reflection and reads it before trying the same task again. In the HotPotQA ablation with gold context, adding reflection improved accuracy by eight percentage points over replaying the most recent attempt alone.",
+    "url": "https://arxiv.org/abs/2303.11366",
+    "code": "https://github.com/noahshinn/reflexion"
+  },
+  {
+    "id": "2612.06756",
+    "name": "CoEvo-RSI",
+    "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+    "year": 2026,
+    "category": "harness",
+    "summary": "CoEvo-RSI updates both model weights and the code that mediates the agent’s actions. On Terminal-Bench 2, swapping the round-13 harness for the round-40 harness hurt the round-13 model by 2.4 percentage points and helped the round-40 model by 6.3 points.",
+    "url": "https://arxiv.org/abs/2612.06756",
+    "code": ""
+  },
+  {
+    "id": "2505.22954",
+    "name": "Darwin Godel Machine",
+    "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+    "year": 2025,
+    "category": "harness",
+    "summary": "Coding agents modify themselves and enter an archive that future generations can branch from. On SWE-bench, the full system outperformed two controls that separately kept the original agent in charge of making edits or restricted edits to the latest working version.",
+    "url": "https://arxiv.org/abs/2505.22954",
+    "code": "https://github.com/jennyzzt/dgm"
+  },
+  {
+    "id": "2504.15228",
+    "name": "SICA",
+    "title": "A Self-Improving Coding Agent",
+    "year": 2025,
+    "category": "harness",
+    "summary": "SICA edits its own code, including the tools it uses to locate symbols and change files. Its score rose from 17% to 53% on a fixed random sample of 50 SWE-bench Verified problems that the authors evaluated repeatedly during development.",
+    "url": "https://arxiv.org/abs/2504.15228",
+    "code": "https://github.com/MaximeRobeyns/self_improving_coding_agent"
+  },
+  {
+    "id": "2408.08435",
+    "name": "ADAS",
+    "title": "Automated Design of Agentic Systems",
+    "year": 2024,
+    "category": "harness",
+    "summary": "A separate design agent writes code for new agents after reviewing earlier designs and their scores. The authors transferred three designs discovered on multilingual math problems to DROP, where all three beat the hand-designed baselines on reading comprehension.",
+    "url": "https://arxiv.org/abs/2408.08435",
+    "code": "https://github.com/ShengranHu/ADAS"
+  },
+  {
+    "id": "2611.24578",
+    "name": "BaseRSI",
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "year": 2026,
+    "category": "weights",
+    "summary": "BaseRSI measures how a harness changes activations inside a vision-language model and uses those differences to edit its weights. Across five held-out benchmarks, repeated edits fitted on the student’s own responses achieved 70.7% mean accuracy, versus 68.3% for the same number of fits on teacher responses.",
+    "url": "https://arxiv.org/abs/2611.24578",
+    "code": "https://github.com/beita6969/BaseRSI"
+  },
+  {
+    "id": "2506.10943",
+    "name": "SEAL",
+    "title": "Self-Adapting Language Models",
+    "year": 2025,
+    "category": "weights",
+    "summary": "SEAL generates its own fine-tuning examples and update instructions, then uses downstream performance after the update to reward successful edits. In the sequential editing experiment (Figure 6), accuracy on earlier passages gradually declined as the model incorporated new ones.",
+    "url": "https://arxiv.org/abs/2506.10943",
+    "code": "https://github.com/Continual-Intelligence/SEAL"
+  },
+  {
+    "id": "2505.03335",
+    "name": "Absolute Zero",
+    "title": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+    "year": 2025,
+    "category": "weights",
+    "summary": "A single model proposes and solves programming tasks, using code execution to check its work. In the 7B ablation (Table 2), training both roles produced an average score of 46.8 across coding and math, compared with 45.4 when training only the solver.",
+    "url": "https://arxiv.org/abs/2505.03335",
+    "code": "https://github.com/LeapLabTHU/Absolute-Zero-Reasoner"
+  },
+  {
+    "id": "2401.10020",
+    "name": "Self-Rewarding LMs",
+    "title": "Self-Rewarding Language Models",
+    "year": 2024,
+    "category": "weights",
+    "summary": "The model scores its own candidate answers and uses the resulting preferences for iterative direct preference optimization. Its AlpacaEval 2.0 win rate rose from 9.94% to 20.44% between iterations one and three, though average response length more than doubled over the same period.",
+    "url": "https://arxiv.org/abs/2401.10020",
+    "code": ""
+  },
+  {
+    "id": "2401.01335",
+    "name": "SPIN",
+    "title": "Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models",
+    "year": 2024,
+    "category": "weights",
+    "summary": "SPIN trains a model to favor existing reference answers over responses sampled from its previous checkpoint. On MT-Bench, Zephyr-7B’s score rose from 5.94 to 6.78 by iteration two (Table 6), with the original demonstrations still supplying the positive examples.",
+    "url": "https://arxiv.org/abs/2401.01335",
+    "code": "https://github.com/uclaml/SPIN"
+  },
+  {
+    "id": "2308.08998",
+    "name": "ReST",
+    "title": "Reinforced Self-Training (ReST) for Language Modeling",
+    "year": 2023,
+    "category": "weights",
+    "summary": "ReST samples translations, filters them with a learned reward model, and reuses the selected examples for offline updates. Human raters preferred every tested variant to the behavior cloning baseline, yet their ranking of the variants differed from the reward model’s ranking (Figure 7).",
+    "url": "https://arxiv.org/abs/2308.08998",
+    "code": ""
+  },
+  {
+    "id": "2203.14465",
+    "name": "STaR",
+    "title": "STaR: Bootstrapping Reasoning With Reasoning",
+    "year": 2022,
+    "category": "weights",
+    "summary": "STaR fine-tunes a model on its own explanations for correct answers and retries failed questions with the answer supplied as a hint. On CommonsenseQA, adding this second chance during training raised GPT-J’s accuracy from 68.8% to 72.5% (Table 1).",
+    "url": "https://arxiv.org/abs/2203.14465",
+    "code": "https://github.com/ezelikman/STaR"
+  },
+  {
+    "id": "2612.14864",
+    "name": "RSI Meta-Analysis",
+    "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+    "year": 2026,
+    "category": "evaluation",
+    "summary": "This review covers 55 studies of weight updates on math and programming tasks. Among results that tracked three rounds, each successive round added less on average, and the scarcity of compute-matched controls leaves the contribution of recursion itself uncertain.",
+    "url": "https://arxiv.org/abs/2612.14864",
+    "code": ""
+  },
+  {
+    "id": "2611.02797",
+    "name": "SelfImprove-Bench",
+    "title": "SelfImprove-Bench: Evaluating Generalization in Self-Improving Agents",
+    "year": 2026,
+    "category": "evaluation",
+    "summary": "Five tests range from replaying familiar game instances to transferring across games that require different capabilities. Even within the reasoning category, all three methods improved when transferring from Hero to Sweepmine and lost ground when the direction was reversed.",
+    "url": "https://arxiv.org/abs/2611.02797",
+    "code": "https://github.com/theseus-labs-rsi/SelfImprove-Bench"
+  },
+  {
+    "id": "2608.04003",
+    "name": "PAST-Bench",
+    "title": "PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents",
+    "year": 2026,
+    "category": "evaluation",
+    "summary": "Agents start each task in a fresh session, with retained experience enabled or disabled across matched task sequences. Similar gains on later tasks can hide different behavior, so the benchmark checks whether agents actually saved, retrieved, and updated the relevant information.",
+    "url": "https://arxiv.org/abs/2608.04003",
+    "code": "https://github.com/Gen-Verse/PAST-Bench"
+  },
+  {
+    "id": "2602.12670",
+    "name": "SkillsBench",
+    "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+    "year": 2026,
+    "category": "evaluation",
+    "summary": "Version 4 tests 18 model and harness combinations on the same 87 tasks with and without curated skills. Mean pass rates rose from 33.9% to 50.5%, leaving open whether agents could reproduce those gains after losing access to the skill files.",
+    "url": "https://arxiv.org/abs/2602.12670",
+    "code": "https://github.com/benchflow-ai/skillsbench"
+  },
+  {
+    "id": "2310.01798",
+    "name": "Intrinsic Self-Correction",
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "year": 2023,
+    "category": "evaluation",
+    "summary": "On GSM8K, GPT-3.5 scored 75.9% initially and 84.3% when an oracle identified answers to revise. Without that signal, accuracy fell to 75.1% after one round, illustrating how much the decision to retry can influence measured self-correction.",
+    "url": "https://arxiv.org/abs/2310.01798",
+    "code": ""
+  },
+  {
+    "id": "2303.17651",
+    "name": "Self-Refine",
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "year": 2023,
+    "category": "evaluation",
+    "summary": "A single model drafts, critiques, and revises an answer without updating its weights. Specific feedback outperforms generic advice and feedback-free revision on all three tasks in Table 2, an ablation that measures improvements to the current output.",
+    "url": "https://arxiv.org/abs/2303.17651",
+    "code": "https://github.com/madaan/self-refine"
+  }
+]

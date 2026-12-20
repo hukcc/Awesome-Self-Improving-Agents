@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light dark;
+  --paper:#fff; --ink:#20272a; --muted:#596467; --line:#dce2e2;
+  --soft:#f4f7f6; --accent:#126555; --active:#e5f3ee; --link:#17579a;
+  --memory:#146856; --harness:#195a99; --weights:#855807; --evaluation:#744394;
+}
+@media (prefers-color-scheme:dark) {
+  :root {
+    --paper:#1b2529; --ink:#edf6f6; --muted:#b4c7cb; --line:#3e5056;
+    --soft:#253439; --accent:#8edbc5; --active:#233f3d; --link:#a5ccff;
+    --memory:#8edbc5; --harness:#a5ccff; --weights:#ffcd7f; --evaluation:#dcafff;
+  }
+}
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif }
+h1,h2,h3,p,fieldset,legend,ol { margin:0; padding:0 }
+a { color:var(--link); text-decoration:none }
+a:hover { text-decoration:underline }
+:focus-visible { outline:3px solid var(--accent); outline-offset:3px }
+button,input,select { font:inherit; color:inherit; min-width:0; accent-color:var(--accent) }
+button,input[type=search],select { background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:7px 12px }
+button,select,.code { cursor:pointer; font-size:14px }
+button:hover { background:var(--soft) }
+.skip { position:absolute; top:-100px; left:18px; padding:8px; background:var(--paper) }
+.skip:focus { top:8px }
+.shell { width:min(1160px,calc(100% - 64px)); margin-inline:auto }
+.row { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap }
+header { padding-top:30px }
+.eyebrow,legend,aside label[for] { font-size:13px; font-weight:600; color:var(--accent) }
+h1 { font-size:clamp(26px,3.3vw,34px); margin-top:6px; letter-spacing:-.03em; line-height:1.25; font-weight:680 }
+h2 { font-size:17px }
+nav a,#stats,#count,footer a,legend,aside label[for] { color:var(--muted) }
+.top,#stats,footer,#count { font-size:14px }
+#stats { margin:12px 0 }
+.tabs { justify-content:flex-start; gap:24px; border-bottom:1px solid var(--line) }
+.tabs a { padding:9px 0; border-bottom:2px solid transparent }
+.tabs a[aria-current] { font-weight:650; color:var(--accent); border-color:currentColor }
+main { padding-top:24px; min-height:50vh }
+.search { gap:10px; margin-bottom:24px; flex-wrap:nowrap }
+#search { flex:1; height:44px; font-size:16px; padding-inline:15px }
+#share { height:44px }
+.layout { display:grid; grid-template-columns:255px minmax(0,1fr); gap:30px; align-items:start }
+aside { position:sticky; top:20px; border-right:1px solid var(--line); padding-right:20px }
+aside .row,.toolbar { min-height:40px }
+.reset,.copy { border:0; background:transparent; color:var(--accent); padding:5px 6px }
+.reset:hover,.copy:hover { text-decoration:underline }
+fieldset { min-width:0; border:none; margin:15px 0 22px }
+legend { margin-bottom:6px }
+#topics { display:grid; gap:4px }
+#topics button { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:9px; text-align:left; line-height:1.4; border:none }
+#topics span { font-variant-numeric:tabular-nums; color:var(--muted); font-size:13px }
+#topics [aria-pressed=true] { background:var(--active); color:var(--accent); font-weight:650 }
+.more { display:grid; gap:15px; padding-bottom:15px }
+#year { display:block; width:100%; margin-top:6px; color:var(--ink); font-weight:400 }
+.code { display:flex; gap:7px; align-items:center; min-height:36px }
+.code input { margin:0; width:16px; height:16px }
+.toolbar { padding-bottom:12px }
+article,#empty { border-top:1px solid var(--line); padding:22px 0 }
+article { overflow-wrap:anywhere }
+article h2 { font-size:18px; line-height:1.38; letter-spacing:-.012em; margin:7px 0 8px; text-wrap:pretty }
+article h2 a { color:var(--ink) }
+article h2 a:hover { color:var(--link) }
+.meta { display:flex; align-items:center; flex-wrap:wrap; gap:4px 13px; font-size:13px; color:var(--muted) }
+.meta a { font-weight:650 }
+.memory { color:var(--memory) }
+.harness { color:var(--harness) }
+.weights { color:var(--weights) }
+.evaluation { color:var(--evaluation) }
+.actions { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-top:9px; font-size:14px }
+.actions .copy { margin-left:auto }
+#empty { padding:48px 0; text-align:center }
+#empty p { color:var(--muted); margin:8px 0 }
+#guide { max-width:840px; margin:auto }
+#guide h2 { font-size:24px; line-height:1.35; margin-bottom:10px }
+#guide ol { margin-top:25px; list-style:none; counter-reset:reading }
+#guide li { counter-increment:reading; padding:21px 0 21px 48px; border-top:1px solid var(--line); position:relative }
+#guide li::before { content:counter(reading,decimal-leading-zero); position:absolute; top:20px; left:2px; font-size:18px; font-weight:650; color:var(--accent) }
+#guide li p { margin:6px 0 10px }
+#guide li>a { font-size:14px; color:var(--accent); font-weight:600 }
+footer { margin-top:34px; padding:22px 0; border-top:1px solid var(--line) }
+#notice:not(:empty) { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); padding:9px 16px; border-radius:6px; color:var(--paper); background:var(--ink) }
+@media (max-width:850px) {
+  .shell { width:calc(100% - 36px) }
+  header { padding-top:18px }
+  .heading { gap:10px }
+  .layout { display:block }
+  aside { position:static; border:none; padding:0 }
+  aside .row { min-height:30px }
+  fieldset,.search { margin:0 0 12px }
+  legend { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  #topics { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px }
+  #topics button { background:var(--soft); font-size:13px; padding:8px; gap:7px }
+  .more { align-items:end; grid-template-columns:minmax(0,1fr) auto; gap:22px; padding-bottom:18px }
+  .code { min-height:39px }
+  article { padding-block:18px }
+  select,button { min-height:38px }
+  .actions { gap:12px }
+  #guide li { padding-left:34px }
+}
+@media (max-width:520px) {
+  .search { display:grid; grid-template-columns:minmax(0,1fr) }
+  #share { justify-self:start; height:auto; min-height:32px; padding:0; border:0; color:var(--accent) }
+  .toolbar { gap:6px }
+  #sort { padding-inline:6px }
+  #stats { font-size:13px }
+  .actions { font-size:13px; gap:10px }
+  article h2 { font-size:17px }
+}
