@@ -1,22 +1,40 @@
-# Awesome-Self-Improving-Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Recursive Self-Improvement (RSI) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Papers](https://img.shields.io/badge/Papers-21-blue.svg)](#find-your-papers) [![Code](https://img.shields.io/badge/With%20code-16-2ea44f.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/?code=1) [![Browser](https://img.shields.io/badge/Interactive-Browser-blueviolet.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/) [![Last commit](https://img.shields.io/github/last-commit/hukcc/Awesome-Self-Improving-Agents)](https://github.com/hukcc/Awesome-Self-Improving-Agents/commits/main)
+[![RSI reading list](https://img.shields.io/badge/RSI%20focus-8-087869.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/?rsi=1) [![Papers](https://img.shields.io/badge/Papers-23-blue.svg)](#find-your-papers) [![Code](https://img.shields.io/badge/With%20code-18-2ea44f.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/?code=1) [![Browser](https://img.shields.io/badge/Interactive-Browser-blueviolet.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/) [![Last commit](https://img.shields.io/github/last-commit/hukcc/Awesome-Self-Improving-Agents)](https://github.com/hukcc/Awesome-Self-Improving-Agents/commits/main)
 
-**What does an agent keep after a successful attempt, and does it help on the next task?**
+**Can an AI agent get better at improving itself?**
 
-A curated collection of **21 papers** on self-improving AI agents. Each entry pairs a mechanism with an experiment or control. Results are reported by the original authors under different protocols.
+In **recursive self-improvement (RSI)**, a change made in one round helps shape how the system proposes, evaluates or applies changes in the next. A useful test is to hold the original improver fixed and give it the same tasks and budget as the evolving one.
 
-> 🔎 **[Interactive Browser](https://hukcc.github.io/Awesome-Self-Improving-Agents/)** · [With code](https://hukcc.github.io/Awesome-Self-Improving-Agents/?code=1) · [Reading guide](https://hukcc.github.io/Awesome-Self-Improving-Agents/?tab=guide)
->
-> 📖 **[A four-cell experiment](docs/reading-guide.md#a-control-worth-remembering)** · Why the same harness change helped one checkpoint and hurt another.
+> **[Start with 8 RSI papers](https://hukcc.github.io/Awesome-Self-Improving-Agents/?rsi=1)** · [Explore all 23 papers](https://hukcc.github.io/Awesome-Self-Improving-Agents/) · [RSI reading guide](https://hukcc.github.io/Awesome-Self-Improving-Agents/?tab=guide) · [With code](https://hukcc.github.io/Awesome-Self-Improving-Agents/?code=1)
+
+## RSI reading list
+
+Start with the experiments that isolate the role of the improver. Then follow feedback through model updates and read the evidence on diminishing returns.
+
+| Paper | Question to ask |
+| --- | --- |
+| [**Hyperagents**](https://arxiv.org/abs/2603.19461) | Does changing the meta agent help when the task agent can already change? |
+| [**Darwin Godel Machine**](https://arxiv.org/abs/2505.22954) | What happens if the original coding agent writes every generation of edits? |
+| [**STOP**](https://arxiv.org/abs/2310.02304) | Can a rewritten optimizer improve programs on tasks it never saw? |
+| [**SICA**](https://arxiv.org/abs/2504.15228) | How does the system choose the agent that will make the next edit? |
+| [**Self-Rewarding LMs**](https://arxiv.org/abs/2401.10020) | As the model learns from its own ratings, does it become a better judge? |
+| [**CoEvo-RSI**](https://arxiv.org/abs/2612.06756) | Do later models and harnesses still work when paired with earlier versions? |
+| [**BaseRSI**](https://arxiv.org/abs/2611.24578) | Can the next round start from a model that has absorbed what its harness taught it? |
+| [**RSI Meta-Analysis**](https://arxiv.org/abs/2612.14864) | How much of the gain survives comparisons with the same compute budget? |
+
+The other 15 papers cover supporting methods, benchmarks and baselines. A better second attempt alone does not establish RSI.
+
+📖 [Worked example](docs/reading-guide.md#a-control-worth-remembering) · Why the same harness change helped one model checkpoint and hurt another.
 
 ## Table of Contents
 
+- [RSI reading list](#rsi-reading-list)
 - [Latest Updates](#latest-updates)
 - [Find Your Papers](#find-your-papers)
 - [Taxonomy](#taxonomy)
   - [Memory and reusable skills](#memory) · 4 papers
-  - [Harness and code evolution](#harness) · 4 papers
+  - [Harness and code evolution](#harness) · 6 papers
   - [Model updates](#weights) · 7 papers
   - [Evaluation and limits](#evaluation) · 6 papers
 - [Contributing](#contributing)
@@ -25,6 +43,7 @@ A curated collection of **21 papers** on self-improving AI agents. Each entry pa
 
 ## Latest Updates
 
+- **[2026/12]** Added an RSI reading list, a dedicated filter and two studies of how the improver itself changes, STOP and Hyperagents.
 - **[2026/12]** Released the first 21 annotated papers, the interactive browser and a guide to evaluating transfer.
 
 ## Find Your Papers
@@ -32,10 +51,10 @@ A curated collection of **21 papers** on self-improving AI agents. Each entry pa
 [Memory and reusable skills](https://hukcc.github.io/Awesome-Self-Improving-Agents/?category=memory) · [Harness and code evolution](https://hukcc.github.io/Awesome-Self-Improving-Agents/?category=harness) · [Model updates](https://hukcc.github.io/Awesome-Self-Improving-Agents/?category=weights) · [Evaluation and limits](https://hukcc.github.io/Awesome-Self-Improving-Agents/?category=evaluation)
 
 <details>
-<summary><b>Browse by topic</b> · 4 topics · 21 papers</summary>
+<summary><b>Browse by topic</b> · 4 topics · 23 papers</summary>
 
 - **Memory and reusable skills** — [Agent Workflow Memory](#paper-2409-07429) · [ExpeL](#paper-2308-10144) · [Voyager](#paper-2305-16291) · [Reflexion](#paper-2303-11366)
-- **Harness and code evolution** — [CoEvo-RSI](#paper-2612-06756) · [Darwin Godel Machine](#paper-2505-22954) · [SICA](#paper-2504-15228) · [ADAS](#paper-2408-08435)
+- **Harness and code evolution** — [CoEvo-RSI](#paper-2612-06756) · [Hyperagents](#paper-2603-19461) · [Darwin Godel Machine](#paper-2505-22954) · [SICA](#paper-2504-15228) · [ADAS](#paper-2408-08435) · [STOP](#paper-2310-02304)
 - **Model updates** — [BaseRSI](#paper-2611-24578) · [SEAL](#paper-2506-10943) · [Absolute Zero](#paper-2505-03335) · [Self-Rewarding LMs](#paper-2401-10020) · [SPIN](#paper-2401-01335) · [ReST](#paper-2308-08998) · [STaR](#paper-2203-14465)
 - **Evaluation and limits** — [RSI Meta-Analysis](#paper-2612-14864) · [SelfImprove-Bench](#paper-2611-02797) · [PAST-Bench](#paper-2608-04003) · [SkillsBench](#paper-2602-12670) · [Intrinsic Self-Correction](#paper-2310-01798) · [Self-Refine](#paper-2303-17651)
 
@@ -43,7 +62,7 @@ A curated collection of **21 papers** on self-improving AI agents. Each entry pa
 
 ## Taxonomy
 
-The primary category reflects the question each paper helps answer. Some systems change several components. Evaluation papers include within-task refinement baselines for comparison.
+The RSI reading list cuts across these topics. Each paper below has one primary category. Some experiments isolate a recursive mechanism, while others measure what an agent can accomplish with fixed tools, memory or extra attempts.
 
 | Topic | Question | Useful control |
 | --- | --- | --- |
@@ -98,7 +117,7 @@ Dates refer to the first arXiv submission. Code badges link to verified project 
 ## 🟢 Harness and code evolution
 
 <details open>
-<summary><b>4 papers</b> · 3 with code</summary>
+<summary><b>6 papers</b> · 5 with code</summary>
 
 <table width="100%">
 <thead><tr><th align="left" width="63%">Paper and experimental finding</th><th>Method / study</th><th>arXiv</th><th>Resources</th></tr></thead>
@@ -108,6 +127,12 @@ Dates refer to the first arXiv submission. Code badges link to verified project 
   <td align="center"><a href="https://hukcc.github.io/Awesome-Self-Improving-Agents/?paper=2612.06756">CoEvo-RSI</a></td>
   <td align="center">2026/12</td>
   <td align="center">—</td>
+</tr>
+<tr>
+  <td><a id="paper-2603-19461"></a><b><a href="https://arxiv.org/abs/2603.19461">Hyperagents</a></b><br><sub>A hyperagent can edit both the agent solving a task and the meta agent that proposes changes. In Figure 2, allowing the meta agent to evolve improved test performance on paper review and robotics reward design compared with keeping the initial meta agent fixed.</sub></td>
+  <td align="center"><a href="https://hukcc.github.io/Awesome-Self-Improving-Agents/?paper=2603.19461">Hyperagents</a></td>
+  <td align="center">2026/03</td>
+  <td align="center"><a href="https://github.com/facebookresearch/Hyperagents"><img src="https://img.shields.io/badge/Code-Link-blue?logo=github" alt="Code" /></a></td>
 </tr>
 <tr>
   <td><a id="paper-2505-22954"></a><b><a href="https://arxiv.org/abs/2505.22954">Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents</a></b><br><sub>Coding agents modify themselves and enter an archive that future generations can branch from. On SWE-bench, the full system outperformed two controls that separately kept the original agent in charge of making edits or restricted edits to the latest working version.</sub></td>
@@ -126,6 +151,12 @@ Dates refer to the first arXiv submission. Code badges link to verified project 
   <td align="center"><a href="https://hukcc.github.io/Awesome-Self-Improving-Agents/?paper=2408.08435">ADAS</a></td>
   <td align="center">2024/08</td>
   <td align="center"><a href="https://github.com/ShengranHu/ADAS"><img src="https://img.shields.io/badge/Code-Link-blue?logo=github" alt="Code" /></a></td>
+</tr>
+<tr>
+  <td><a id="paper-2310-02304"></a><b><a href="https://arxiv.org/abs/2310.02304">Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation</a></b><br><sub>STOP uses a code optimizer to rewrite its own search procedure while keeping the language model fixed. In Table 1, an optimizer selected after four rounds beat the starting optimizer on all five new tasks, though individual runs did not improve monotonically.</sub></td>
+  <td align="center"><a href="https://hukcc.github.io/Awesome-Self-Improving-Agents/?paper=2310.02304">STOP</a></td>
+  <td align="center">2023/10</td>
+  <td align="center"><a href="https://github.com/microsoft/stop"><img src="https://img.shields.io/badge/Code-Link-blue?logo=github" alt="Code" /></a></td>
 </tr>
 </tbody>
 </table>
@@ -244,9 +275,9 @@ Dates refer to the first arXiv submission. Code badges link to verified project 
 
 ## Contributing
 
-Suggestions are welcome. Open an issue with the paper, the component that changes and a table, figure or ablation worth reading.
+For an RSI paper, tell us what changes, how the next round uses it and which experiment tests its contribution. We also welcome baselines and evaluations that clarify the limits of RSI.
 
-To add a paper, edit [data/papers.json](data/papers.json). Include the first arXiv year, a short name, the full title and a two-sentence experimental note. Use an empty string for unverified code links. Run `python3 scripts/generate_readme.py`, then `python3 scripts/generate_readme.py --check`. The website reads the same records directly.
+To add a paper, edit [data/papers.json](data/papers.json). Include the first arXiv year, a short name, the full title and a two-sentence experimental note. Use an empty string for unverified code links. To include a paper in the RSI reading list, add an `rsi` object with a consecutive integer `order` and a short `question`. Run `python3 scripts/generate_readme.py`, then `python3 scripts/generate_readme.py --check`. The website reads the same records directly.
 
 To preview locally, run `python3 -m http.server 8000` from the repository root and open [localhost](http://localhost:8000/).
 

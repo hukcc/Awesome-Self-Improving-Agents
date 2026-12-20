@@ -3,32 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Awesome Self-Improving Agents | Paper browser</title>
-  <meta name="description" content="Explore experiments on agent memory, evolving harnesses, model updates and transfer to new tasks. Search paper notes and filter by topic, year and code availability.">
-  <meta property="og:title" content="Awesome Self-Improving Agents">
-  <meta property="og:description" content="What does an agent keep after a successful attempt? Read the experiments that separate better retries from progress on new tasks.">
+  <title>Awesome Recursive Self-Improvement (RSI) | Paper browser</title>
+  <meta name="description" content="Explore recursive self-improvement (RSI) in AI agents. Compare evolving optimizers, model and harness updates, feedback loops and the controls used to test them.">
+  <meta property="og:title" content="Awesome Recursive Self-Improvement (RSI)">
+  <meta property="og:description" content="Can an AI agent get better at improving itself? Explore the papers, code and experiments behind recursive self-improvement.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hukcc.github.io/Awesome-Self-Improving-Agents/">
-  <link rel="stylesheet" href="assets/styles.css">
-  <script defer src="assets/app.js"></script>
+  <link rel="stylesheet" href="assets/styles.css?v=rsi1">
+  <script defer src="assets/app.js?v=rsi1"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="shell">
     <div class="heading row">
       <div>
-        <p class="eyebrow">AI agents / Research collection</p>
-        <h1>Awesome Self-Improving Agents</h1>
+        <p class="eyebrow">AI agents · Papers and code</p>
+        <h1>Awesome Recursive Self-Improvement (RSI)</h1>
       </div>
       <nav class="top row" aria-label="Resources">
         <a href="https://github.com/hukcc/Awesome-Self-Improving-Agents">GitHub ↗</a>
         <a href="https://github.com/hukcc/Awesome-Self-Improving-Agents/issues">Contribute</a>
       </nav>
     </div>
-    <p id="stats">What carries over from one task to the next?</p>
+    <p class="lead">Can an AI agent get better at improving itself?</p>
+    <p id="stats"></p>
     <nav class="tabs row" aria-label="Collection views">
+      <a id="focus" href="?rsi=1">RSI focus</a>
       <a id="browse" href="./">All papers</a>
-      <a id="read" href="?tab=guide">Reading guide</a>
+      <a id="read" href="?tab=guide">RSI reading guide</a>
     </nav>
   </header>
   <main id="main" class="shell">
@@ -57,6 +59,7 @@
           <div class="toolbar row">
             <p id="count" role="status" aria-live="polite"></p>
             <select id="sort" aria-label="Sort papers">
+              <option value="rsi">RSI first</option>
               <option value="newest">Newest first</option>
               <option value="oldest">Oldest first</option>
               <option value="title">Title A–Z</option>
@@ -72,9 +75,19 @@
       </div>
     </section>
     <section id="guide" hidden>
-      <h2>What carries over from one task to the next?</h2>
-      <p>Follow one idea across two papers. Check what changes during the experiment, what the agent can still access at test time, and whether the next problem is new.</p>
+      <h2>How do we test recursive self-improvement?</h2>
+      <p>Trace one change from one round to the next. Does it help the system design, judge or apply its next change? Compare an evolving improver with the original one on fresh tasks at the same budget.</p>
       <ol>
+        <li>
+          <h3>Who makes the next improvement?</h3>
+          <p>Start with <a href="?paper=2603.19461">Hyperagents</a> and <a href="?paper=2505.22954">Darwin Gödel Machine</a>. Both include a comparison that fixes the initial improver. Then ask whether the optimizer in <a href="?paper=2310.02304">STOP</a> transfers to new tasks.</p>
+          <a href="?rsi=1">Follow the RSI reading list →</a>
+        </li>
+        <li>
+          <h3>Can the feedback improve too?</h3>
+          <p>In <a href="?paper=2401.10020">Self-Rewarding LMs</a>, the model judges answers that shape its next update. Look at how well its judgments agree with human preferences. Then read the <a href="?paper=2612.14864">RSI meta-analysis</a> for the limits of comparing gains across rounds.</p>
+          <a href="?rsi=1&amp;category=weights">Explore RSI and model updates →</a>
+        </li>
         <li>
           <h3>Can feedback help beyond a single answer?</h3>
           <p>Compare the revisions in <a href="?paper=2303.17651">Self-Refine</a> with the advice extracted by <a href="?paper=2308.10144">ExpeL</a>. Which tasks did the agent see when it wrote that advice?</p>

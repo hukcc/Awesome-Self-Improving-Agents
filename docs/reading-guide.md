@@ -1,8 +1,20 @@
-# Reading self-improvement papers
+# Reading recursive self-improvement (RSI) papers
 
 [Back to the list](../README.md)
 
-## Start with a question
+## Can an agent get better at improving itself?
+
+[Browse the RSI reading list](https://hukcc.github.io/Awesome-Self-Improving-Agents/?rsi=1)
+
+A coding agent can get better at solving tasks while the program that proposes edits stays unchanged. To look for recursion, trace which version writes or evaluates the next edit. To measure its contribution, give the original and updated improvers the same starting point, task distribution and budget.
+
+1. **Identify the improver.** [SICA](https://arxiv.org/abs/2504.15228) selects a version to make the next edit. [STOP, Table 1](https://arxiv.org/pdf/2310.02304#page=6) tests whether a revised optimizer transfers to five new tasks.
+2. **Keep the first improver fixed.** Compare the ablations in [Darwin Gödel Machine, §4.3](https://arxiv.org/pdf/2505.22954#page=6) and [Hyperagents, Figure 2](https://arxiv.org/pdf/2603.19461#page=9). Can the task solver still change in the control condition?
+3. **Follow the feedback.** In [Self-Rewarding LMs](https://arxiv.org/abs/2401.10020), the updated model evaluates candidate answers for further training. Read the judgment results separately from answer quality.
+4. **Track the model and its tools.** [BaseRSI](https://arxiv.org/abs/2611.24578) writes information from a harness into model weights. [CoEvo-RSI](https://arxiv.org/abs/2612.06756) evolves both components. The example below checks how well they work together.
+5. **Check the budget.** The [RSI meta-analysis](https://arxiv.org/abs/2612.14864) focuses on repeated weight updates. Which studies compare an equal amount of training or sampling with and without recursion?
+
+## Supporting methods and controls
 
 | Question | Read together | What to compare |
 | --- | --- | --- |
@@ -20,7 +32,7 @@ In [CoEvo-RSI, Figure 2a](https://arxiv.org/pdf/2612.06756#page=6), the authors 
 | Round 13 | 35.4% | 33.0% | −2.4 percentage points |
 | Round 40 | 38.3% | 44.6% | +6.3 percentage points |
 
-The matched system gained 9.2 points between rounds 13 and 40. The same harness change had opposite effects on the two models. This makes compatibility a separate question to test. These four cells alone cannot tell us whether the later harness will help another model family.
+The matched system gained 9.2 points between rounds 13 and 40. The same harness change had opposite effects on the two models. This makes compatibility a separate question to test. These four cells alone cannot tell us whether the later harness will help another model family. To isolate the value of recursion, also compare against a run in which the same fixed agent proposes every harness update.
 
 ## Reading checklist
 

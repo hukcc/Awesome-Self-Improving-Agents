@@ -47,7 +47,11 @@
     "category": "harness",
     "summary": "CoEvo-RSI updates both model weights and the code that mediates the agent’s actions. On Terminal-Bench 2, swapping the round-13 harness for the round-40 harness hurt the round-13 model by 2.4 percentage points and helped the round-40 model by 6.3 points.",
     "url": "https://arxiv.org/abs/2612.06756",
-    "code": ""
+    "code": "",
+    "rsi": {
+      "order": 6,
+      "question": "Do later models and harnesses still work when paired with earlier versions?"
+    }
   },
   {
     "id": "2505.22954",
@@ -57,7 +61,11 @@
     "category": "harness",
     "summary": "Coding agents modify themselves and enter an archive that future generations can branch from. On SWE-bench, the full system outperformed two controls that separately kept the original agent in charge of making edits or restricted edits to the latest working version.",
     "url": "https://arxiv.org/abs/2505.22954",
-    "code": "https://github.com/jennyzzt/dgm"
+    "code": "https://github.com/jennyzzt/dgm",
+    "rsi": {
+      "order": 2,
+      "question": "What happens if the original coding agent writes every generation of edits?"
+    }
   },
   {
     "id": "2504.15228",
@@ -67,7 +75,11 @@
     "category": "harness",
     "summary": "SICA edits its own code, including the tools it uses to locate symbols and change files. Its score rose from 17% to 53% on a fixed random sample of 50 SWE-bench Verified problems that the authors evaluated repeatedly during development.",
     "url": "https://arxiv.org/abs/2504.15228",
-    "code": "https://github.com/MaximeRobeyns/self_improving_coding_agent"
+    "code": "https://github.com/MaximeRobeyns/self_improving_coding_agent",
+    "rsi": {
+      "order": 4,
+      "question": "How does the system choose the agent that will make the next edit?"
+    }
   },
   {
     "id": "2408.08435",
@@ -87,7 +99,11 @@
     "category": "weights",
     "summary": "BaseRSI measures how a harness changes activations inside a vision-language model and uses those differences to edit its weights. Across five held-out benchmarks, repeated edits fitted on the student’s own responses achieved 70.7% mean accuracy, versus 68.3% for the same number of fits on teacher responses.",
     "url": "https://arxiv.org/abs/2611.24578",
-    "code": "https://github.com/beita6969/BaseRSI"
+    "code": "https://github.com/beita6969/BaseRSI",
+    "rsi": {
+      "order": 7,
+      "question": "Can the next round start from a model that has absorbed what its harness taught it?"
+    }
   },
   {
     "id": "2506.10943",
@@ -117,7 +133,11 @@
     "category": "weights",
     "summary": "The model scores its own candidate answers and uses the resulting preferences for iterative direct preference optimization. Its AlpacaEval 2.0 win rate rose from 9.94% to 20.44% between iterations one and three, though average response length more than doubled over the same period.",
     "url": "https://arxiv.org/abs/2401.10020",
-    "code": ""
+    "code": "",
+    "rsi": {
+      "order": 5,
+      "question": "As the model learns from its own ratings, does it become a better judge?"
+    }
   },
   {
     "id": "2401.01335",
@@ -157,7 +177,11 @@
     "category": "evaluation",
     "summary": "This review covers 55 studies of weight updates on math and programming tasks. Among results that tracked three rounds, each successive round added less on average, and the scarcity of compute-matched controls leaves the contribution of recursion itself uncertain.",
     "url": "https://arxiv.org/abs/2612.14864",
-    "code": ""
+    "code": "",
+    "rsi": {
+      "order": 8,
+      "question": "How much of the gain survives comparisons with the same compute budget?"
+    }
   },
   {
     "id": "2611.02797",
@@ -208,5 +232,33 @@
     "summary": "A single model drafts, critiques, and revises an answer without updating its weights. Specific feedback outperforms generic advice and feedback-free revision on all three tasks in Table 2, an ablation that measures improvements to the current output.",
     "url": "https://arxiv.org/abs/2303.17651",
     "code": "https://github.com/madaan/self-refine"
+  },
+  {
+    "id": "2310.02304",
+    "name": "STOP",
+    "title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+    "year": 2023,
+    "category": "harness",
+    "summary": "STOP uses a code optimizer to rewrite its own search procedure while keeping the language model fixed. In Table 1, an optimizer selected after four rounds beat the starting optimizer on all five new tasks, though individual runs did not improve monotonically.",
+    "url": "https://arxiv.org/abs/2310.02304",
+    "code": "https://github.com/microsoft/stop",
+    "rsi": {
+      "order": 3,
+      "question": "Can a rewritten optimizer improve programs on tasks it never saw?"
+    }
+  },
+  {
+    "id": "2603.19461",
+    "name": "Hyperagents",
+    "title": "Hyperagents",
+    "year": 2026,
+    "category": "harness",
+    "summary": "A hyperagent can edit both the agent solving a task and the meta agent that proposes changes. In Figure 2, allowing the meta agent to evolve improved test performance on paper review and robotics reward design compared with keeping the initial meta agent fixed.",
+    "url": "https://arxiv.org/abs/2603.19461",
+    "code": "https://github.com/facebookresearch/Hyperagents",
+    "rsi": {
+      "order": 1,
+      "question": "Does changing the meta agent help when the task agent can already change?"
+    }
   }
 ]
