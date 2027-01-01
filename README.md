@@ -1,12 +1,12 @@
 # Awesome Recursive Self-Improvement (RSI) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![RSI reading list](https://img.shields.io/badge/RSI%20focus-8-087869.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/?rsi=1) [![Papers](https://img.shields.io/badge/Papers-23-blue.svg)](#find-your-papers) [![Code](https://img.shields.io/badge/With%20code-18-2ea44f.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/?code=1) [![Browser](https://img.shields.io/badge/Interactive-Browser-blueviolet.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/) [![Last commit](https://img.shields.io/github/last-commit/hukcc/Awesome-Self-Improving-Agents)](https://github.com/hukcc/Awesome-Self-Improving-Agents/commits/main)
+[![RSI reading list](https://img.shields.io/badge/RSI%20focus-8-087869.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/?rsi=1) [![Papers](https://img.shields.io/badge/Papers-24-blue.svg)](#find-your-papers) [![Code](https://img.shields.io/badge/With%20code-18-2ea44f.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/?code=1) [![Browser](https://img.shields.io/badge/Interactive-Browser-blueviolet.svg)](https://hukcc.github.io/Awesome-Self-Improving-Agents/) [![Last commit](https://img.shields.io/github/last-commit/hukcc/Awesome-Self-Improving-Agents)](https://github.com/hukcc/Awesome-Self-Improving-Agents/commits/main)
 
 **Can an AI agent get better at improving itself?**
 
 In **recursive self-improvement (RSI)**, a change made in one round helps shape how the system proposes, evaluates or applies changes in the next. A useful test is to hold the original improver fixed and give it the same tasks and budget as the evolving one.
 
-> **[Start with 8 RSI papers](https://hukcc.github.io/Awesome-Self-Improving-Agents/?rsi=1)** · [Explore all 23 papers](https://hukcc.github.io/Awesome-Self-Improving-Agents/) · [RSI reading guide](https://hukcc.github.io/Awesome-Self-Improving-Agents/?tab=guide) · [With code](https://hukcc.github.io/Awesome-Self-Improving-Agents/?code=1)
+> **[Start with 8 RSI papers](https://hukcc.github.io/Awesome-Self-Improving-Agents/?rsi=1)** · [Explore all 24 papers](https://hukcc.github.io/Awesome-Self-Improving-Agents/) · [RSI reading guide](https://hukcc.github.io/Awesome-Self-Improving-Agents/?tab=guide) · [With code](https://hukcc.github.io/Awesome-Self-Improving-Agents/?code=1)
 
 ## RSI reading list
 
@@ -23,7 +23,7 @@ Start with the experiments that isolate the role of the improver. Then follow fe
 | [**BaseRSI**](https://arxiv.org/abs/2611.24578) | Can the next round start from a model that has absorbed what its harness taught it? |
 | [**RSI Meta-Analysis**](https://arxiv.org/abs/2612.14864) | How much of the gain survives comparisons with the same compute budget? |
 
-The other 15 papers cover supporting methods, benchmarks and baselines. A better second attempt alone does not establish RSI.
+The other 16 papers cover supporting methods, benchmarks and baselines. A better second attempt alone does not establish RSI.
 
 📖 [Worked example](docs/reading-guide.md#a-control-worth-remembering) · Why the same harness change helped one model checkpoint and hurt another.
 
@@ -33,7 +33,7 @@ The other 15 papers cover supporting methods, benchmarks and baselines. A better
 - [Latest Updates](#latest-updates)
 - [Find Your Papers](#find-your-papers)
 - [Taxonomy](#taxonomy)
-  - [Memory and reusable skills](#memory) · 4 papers
+  - [Memory and reusable skills](#memory) · 5 papers
   - [Harness and code evolution](#harness) · 6 papers
   - [Model updates](#weights) · 7 papers
   - [Evaluation and limits](#evaluation) · 6 papers
@@ -51,9 +51,9 @@ The other 15 papers cover supporting methods, benchmarks and baselines. A better
 [Memory and reusable skills](https://hukcc.github.io/Awesome-Self-Improving-Agents/?category=memory) · [Harness and code evolution](https://hukcc.github.io/Awesome-Self-Improving-Agents/?category=harness) · [Model updates](https://hukcc.github.io/Awesome-Self-Improving-Agents/?category=weights) · [Evaluation and limits](https://hukcc.github.io/Awesome-Self-Improving-Agents/?category=evaluation)
 
 <details>
-<summary><b>Browse by topic</b> · 4 topics · 23 papers</summary>
+<summary><b>Browse by topic</b> · 4 topics · 24 papers</summary>
 
-- **Memory and reusable skills** — [Agent Workflow Memory](#paper-2409-07429) · [ExpeL](#paper-2308-10144) · [Voyager](#paper-2305-16291) · [Reflexion](#paper-2303-11366)
+- **Memory and reusable skills** — [MixUA](#paper-2611-10439) · [Agent Workflow Memory](#paper-2409-07429) · [ExpeL](#paper-2308-10144) · [Voyager](#paper-2305-16291) · [Reflexion](#paper-2303-11366)
 - **Harness and code evolution** — [CoEvo-RSI](#paper-2612-06756) · [Hyperagents](#paper-2603-19461) · [Darwin Godel Machine](#paper-2505-22954) · [SICA](#paper-2504-15228) · [ADAS](#paper-2408-08435) · [STOP](#paper-2310-02304)
 - **Model updates** — [BaseRSI](#paper-2611-24578) · [SEAL](#paper-2506-10943) · [Absolute Zero](#paper-2505-03335) · [Self-Rewarding LMs](#paper-2401-10020) · [SPIN](#paper-2401-01335) · [ReST](#paper-2308-08998) · [STaR](#paper-2203-14465)
 - **Evaluation and limits** — [RSI Meta-Analysis](#paper-2612-14864) · [SelfImprove-Bench](#paper-2611-02797) · [PAST-Bench](#paper-2608-04003) · [SkillsBench](#paper-2602-12670) · [Intrinsic Self-Correction](#paper-2310-01798) · [Self-Refine](#paper-2303-17651)
@@ -78,11 +78,17 @@ Dates refer to the first arXiv submission. Code badges link to verified project 
 ## 🔵 Memory and reusable skills
 
 <details open>
-<summary><b>4 papers</b> · 4 with code</summary>
+<summary><b>5 papers</b> · 4 with code</summary>
 
 <table width="100%">
 <thead><tr><th align="left" width="63%">Paper and experimental finding</th><th>Method / study</th><th>arXiv</th><th>Resources</th></tr></thead>
 <tbody>
+<tr>
+  <td><a id="paper-2611-10439"></a><b><a href="https://arxiv.org/abs/2611.10439">Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction</a></b><br><sub>MixUA turns separate user-agent trajectories into lessons and files each one under a user-agent pair, a user, an agent, or everyone, depending on who benefits and what it may disclose. With five users and seven agents, pass rates rose by up to 16 points over no memory and up to 5 over a single global memory, and at most 0.02% of privacy probes found a planted private fact in a forbidden scope.</sub></td>
+  <td align="center"><a href="https://hukcc.github.io/Awesome-Self-Improving-Agents/?paper=2611.10439">MixUA</a></td>
+  <td align="center">2026/11</td>
+  <td align="center">—</td>
+</tr>
 <tr>
   <td><a id="paper-2409-07429"></a><b><a href="https://arxiv.org/abs/2409.07429">Agent Workflow Memory</a></b><br><sub>The agent turns web navigation histories into reusable workflows, either from offline examples or from tasks it encounters online. On Mind2Web’s cross-domain split, the online version completed 35.5% of individual steps correctly but only 1.7% of entire tasks, a gap worth tracking in long workflows.</sub></td>
   <td align="center"><a href="https://hukcc.github.io/Awesome-Self-Improving-Agents/?paper=2409.07429">Agent Workflow Memory</a></td>

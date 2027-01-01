@@ -1,5 +1,15 @@
 [
   {
+    "id": "2611.10439",
+    "name": "MixUA",
+    "title": "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction",
+    "year": 2026,
+    "category": "memory",
+    "summary": "MixUA turns separate user-agent trajectories into lessons and files each one under a user-agent pair, a user, an agent, or everyone, depending on who benefits and what it may disclose. With five users and seven agents, pass rates rose by up to 16 points over no memory and up to 5 over a single global memory, and at most 0.02% of privacy probes found a planted private fact in a forbidden scope.",
+    "url": "https://arxiv.org/abs/2611.10439",
+    "code": ""
+  },
+  {
     "id": "2409.07429",
     "name": "Agent Workflow Memory",
     "title": "Agent Workflow Memory",
